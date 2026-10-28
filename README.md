@@ -1,6 +1,6 @@
 # Local Development Environment Switcher
 
-| Milestones: M1 Project detection & config loading ✅ | M2 Shell hook integration ⏳ |
+| Milestones: M1 Project detection & config loading ✅ | M2 Shell hook integration ✅ |
 
 ## Install
 ```bash
