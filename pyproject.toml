@@ -1,0 +1,17 @@
+[project]
+name = "local-dev-env-switcher"
+version = "0.1.0"
+description = "A tool to manage multiple development environments."
+requires-python = ">=3.8"
+dependencies = ["click>=8.0"]
+readme = "README.md"
+
+[project.scripts]
+dev-env-switcher = "local_dev_env_switcher.cli:cli"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
