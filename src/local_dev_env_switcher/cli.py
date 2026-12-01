@@ -99,6 +99,7 @@ def init_rc(shell):
 # ---------------------------------------------------------------------------
 
 @cli.command()
+@click.argument("shell", type=click.Choice(["bash", "zsh"], case_sensitive=False))
 @click.argument("cwd", default=".")
 def hook(shell, cwd):
     """Print the shell hook script for *shell* (eval-able)."""
